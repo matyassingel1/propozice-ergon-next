@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[89468,["/propozice-ergon-next/_next/static/chunks/0v67ezs1.9294.js"],"ViewportBoundary"]
+3:I[89468,["/propozice-ergon-next/_next/static/chunks/0v67ezs1.9294.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ERGON a.s. — Ortopedická obuv, zdravotnický textil a pronájem prostor Praha 6"}],["$","meta","1",{"name":"description","content":"ERGON (IČO 60193701) — Papírenská 1, Praha 6. Výroba individuální ortopedické obuvi, zdravotnického textilu, ortopedických vložek a přímých náhrad nohou. Pronájem 10 000 m² nebytových prostor v Bubenči."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RFX6fszLSJ1e083U2aW5G"}
